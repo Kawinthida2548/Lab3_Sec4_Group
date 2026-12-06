@@ -15,7 +15,7 @@
    * จัดเตรียมโครงสร้างโฟลเดอร์หลัก ได้แก่ `AboutMyTeam` สำหรับเก็บเอกสารทีม และ `Project` สำหรับเก็บ Source Code ภาษา Java
 
 2. **Branching Strategy**
-   * สมาชิกแต่ละคนสร้าง Branch ส่วนตัวแยกออกจาก `main` โดยตั้งชื่อตามรูปแบบ `kawinthida_3905`,`Kanyawee_5737`,`Chatdanay_3971`
+   * สมาชิกแต่ละคนสร้าง Branch ส่วนตัวแยกออกจาก `main` โดยตั้งชื่อตามรูปแบบ `Kawinthida_3905`,`Kanyawee_5737`,`Chatdanay_3971`
    * ทุกคนทำงานพัฒนาโค้ดและไฟล์ `About_Author.md` บน Branch ของตนเองเท่านั้น เพื่อป้องกันการแก้ไขไฟล์ทับซ้อนกัน
 
 3. **Test-Driven Development**
