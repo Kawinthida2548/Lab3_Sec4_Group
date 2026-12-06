@@ -1,5 +1,4 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
-
 import org.junit.jupiter.api.Test;
 
 public class FizzBuzz1_40Test {
@@ -7,5 +6,11 @@ public class FizzBuzz1_40Test {
     public void testNormalNumbers() {
         assertEquals("1", FizzBuzz.convert(1));
         assertEquals("2", FizzBuzz.convert(2));
+    }
+
+     @Test
+    public void testFizzNumbers() {
+        assertEquals("Fizz", FizzBuzz.convert(3));
+        assertEquals("Fizz", FizzBuzz.convert(39));
     }
 }
