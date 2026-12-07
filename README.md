@@ -46,3 +46,23 @@ Lab3_Sec4_Group/
 │           ├── FizzBuzz41_70Test.java # ชุดทดสอบช่วงตัวเลข 41–70 (Kanyawee)
 │           └── FizzBuzz71_100Test.java# ชุดทดสอบช่วงตัวเลข 71–100 (Chatdanay)
 └── README.md                  # เอกสารแนะนำโปรเจกต์
+```
+
+---
+
+## How to Run
+
+1. **เข้าไปยังโฟลเดอร์โปรเจกต์:**
+   ```bash
+   cd Project
+   ```
+   
+2. **รัน Unit Tests ทั้งหมด (JUnit 5):**
+   ```bash
+   mvn test
+   ```
+3. **compile และรันโปรแกรมหลัก (แสดงผล 1–100):**
+   ```bash
+   mvn compile
+   java -cp target/classes FizzBuzz
+   ```
