@@ -16,3 +16,11 @@
 #### I am responsible for: Fizzbuzz
 #### Semester 2/2569
 
+
+# About Author
+
+#### Author: ฉัตรดนัย ไกรราช
+#### My personal quote: สูบบุหรี่เป็นมะเร็ง ข้างมะเส็งคือมะโรง
+#### Don't wait for something outside of yourself to make your dream comes true.
+#### I am responsible for: Buzz
+#### Semester 2/2569
