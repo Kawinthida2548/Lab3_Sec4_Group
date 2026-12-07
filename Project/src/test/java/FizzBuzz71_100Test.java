@@ -14,4 +14,10 @@ public class FizzBuzz71_100Test {
         assertEquals("Fizz", FizzBuzz.convert(72));
         assertEquals("Fizz", FizzBuzz.convert(99));
     }
+
+    @Test
+    public void testBuzzNumbers() {
+        assertEquals("Buzz", FizzBuzz.convert(80));
+        assertEquals("Buzz", FizzBuzz.convert(100));
+    }
 }
