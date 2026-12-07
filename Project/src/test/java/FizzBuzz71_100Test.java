@@ -1,0 +1,11 @@
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+
+public class FizzBuzz71_100Test {
+
+    @Test
+    public void testNormalNumbers() {
+        assertEquals("71", FizzBuzz.convert(71));
+        assertEquals("98", FizzBuzz.convert(98));
+    }
+}
